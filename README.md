@@ -1,10 +1,8 @@
 <p align="center"><img src="assets/banner.svg" alt="Ria Vinod — fast models, faster-feeling interfaces" width="100%"></p>
 
-<p align="center"><b>Most AI is smart and hard to use. Most UI is easy to use and not very smart.</b><br>I'm building for the overlap.</p>
+<p>Most AI is smart and hard to use. Most UI is easy to use and not very smart.<br><b>I'm building for the overlap.</b></p>
 
-<br>
-
-### 🛠️ Tech Stack
+### Tech Stack
 
 <p align="left">
 <img src="https://img.shields.io/badge/C-241827?style=for-the-badge&amp;logo=c&amp;logoColor=f59cc2" alt="C">
@@ -42,8 +40,6 @@
 <img src="https://img.shields.io/badge/VS%20Code-241827?style=for-the-badge&amp;logo=vscodium&amp;logoColor=f59cc2" alt="VS Code">
 </p>
 
-<br>
-
 <p align="center"><img src="profile/activity-graph.svg" alt="Contribution graph" width="100%"></p>
 
 <p align="center">
@@ -54,11 +50,9 @@
 </picture>
 </p>
 
-<br>
-
-<h3 align="center">GitHub stats</h3>
+### GitHub Stats
 
 <p align="center">
-<img src="profile/stats.svg" alt="GitHub stats" height="170">
-<img src="profile/top-langs.svg" alt="Top languages" height="170">
+<img src="profile/stats.svg" alt="GitHub stats" width="60%">
+<img src="profile/top-langs.svg" alt="Top languages" width="38.5%">
 </p>
