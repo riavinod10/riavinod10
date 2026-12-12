@@ -7,37 +7,39 @@
 ### 🛠️ Tech Stack
 
 <p align="left">
-<img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&amp;logo=c&amp;logoColor=black" alt="C">
-<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=white" alt="C++">
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python">
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black" alt="JavaScript">
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&amp;logo=mysql&amp;logoColor=white" alt="SQL">
-<img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&amp;logo=gnubash&amp;logoColor=white" alt="Bash">
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white" alt="HTML5">
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&amp;logo=css&amp;logoColor=white" alt="CSS3">
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&amp;logo=numpy&amp;logoColor=white" alt="NumPy">
-<img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&amp;logo=pandas&amp;logoColor=white" alt="pandas">
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&amp;logo=scikitlearn&amp;logoColor=white" alt="scikit-learn">
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&amp;logo=tensorflow&amp;logoColor=white" alt="TensorFlow">
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&amp;logo=pytorch&amp;logoColor=white" alt="PyTorch">
-<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&amp;logo=huggingface&amp;logoColor=black" alt="Hugging Face">
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&amp;logo=mysql&amp;logoColor=white" alt="MySQL">
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&amp;logo=mongodb&amp;logoColor=white" alt="MongoDB">
-<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge" alt="AWS">
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&amp;logo=docker&amp;logoColor=white" alt="Docker">
-<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&amp;logo=kubernetes&amp;logoColor=white" alt="Kubernetes">
-<img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&amp;logo=terraform&amp;logoColor=white" alt="Terraform">
-<img src="https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&amp;logo=ansible&amp;logoColor=white" alt="Ansible">
-<img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions">
-<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Vercel">
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&amp;logo=linux&amp;logoColor=black" alt="Linux">
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&amp;logo=figma&amp;logoColor=white" alt="Figma">
-<img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge" alt="Canva">
-<img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&amp;logo=notion&amp;logoColor=white" alt="Notion">
-<img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&amp;logo=jira&amp;logoColor=white" alt="Jira">
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub">
-<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&amp;logo=vscodium&amp;logoColor=white" alt="VS Code">
+<img src="https://img.shields.io/badge/C-241827?style=for-the-badge&amp;logo=c&amp;logoColor=f59cc2" alt="C">
+<img src="https://img.shields.io/badge/C%2B%2B-241827?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=f59cc2" alt="C++">
+<img src="https://img.shields.io/badge/Python-241827?style=for-the-badge&amp;logo=python&amp;logoColor=f59cc2" alt="Python">
+<img src="https://img.shields.io/badge/SQL-241827?style=for-the-badge&amp;logo=mysql&amp;logoColor=f59cc2" alt="SQL">
+<img src="https://img.shields.io/badge/HTML5-241827?style=for-the-badge&amp;logo=html5&amp;logoColor=f59cc2" alt="HTML5">
+<img src="https://img.shields.io/badge/CSS3-241827?style=for-the-badge&amp;logo=css&amp;logoColor=f59cc2" alt="CSS3">
+<img src="https://img.shields.io/badge/JavaScript-241827?style=for-the-badge&amp;logo=javascript&amp;logoColor=f59cc2" alt="JavaScript">
+<img src="https://img.shields.io/badge/Jupyter-241827?style=for-the-badge&amp;logo=jupyter&amp;logoColor=f59cc2" alt="Jupyter">
+<img src="https://img.shields.io/badge/NumPy-241827?style=for-the-badge&amp;logo=numpy&amp;logoColor=f59cc2" alt="NumPy">
+<img src="https://img.shields.io/badge/pandas-241827?style=for-the-badge&amp;logo=pandas&amp;logoColor=f59cc2" alt="pandas">
+<img src="https://img.shields.io/badge/Matplotlib-241827?style=for-the-badge" alt="Matplotlib">
+<img src="https://img.shields.io/badge/scikit--learn-241827?style=for-the-badge&amp;logo=scikitlearn&amp;logoColor=f59cc2" alt="scikit-learn">
+<img src="https://img.shields.io/badge/TensorFlow-241827?style=for-the-badge&amp;logo=tensorflow&amp;logoColor=f59cc2" alt="TensorFlow">
+<img src="https://img.shields.io/badge/PyTorch-241827?style=for-the-badge&amp;logo=pytorch&amp;logoColor=f59cc2" alt="PyTorch">
+<img src="https://img.shields.io/badge/Hugging%20Face-241827?style=for-the-badge&amp;logo=huggingface&amp;logoColor=f59cc2" alt="Hugging Face">
+<img src="https://img.shields.io/badge/Streamlit-241827?style=for-the-badge&amp;logo=streamlit&amp;logoColor=f59cc2" alt="Streamlit">
+<img src="https://img.shields.io/badge/MySQL-241827?style=for-the-badge&amp;logo=mysql&amp;logoColor=f59cc2" alt="MySQL">
+<img src="https://img.shields.io/badge/MongoDB-241827?style=for-the-badge&amp;logo=mongodb&amp;logoColor=f59cc2" alt="MongoDB">
+<img src="https://img.shields.io/badge/AWS-241827?style=for-the-badge" alt="AWS">
+<img src="https://img.shields.io/badge/Docker-241827?style=for-the-badge&amp;logo=docker&amp;logoColor=f59cc2" alt="Docker">
+<img src="https://img.shields.io/badge/Kubernetes-241827?style=for-the-badge&amp;logo=kubernetes&amp;logoColor=f59cc2" alt="Kubernetes">
+<img src="https://img.shields.io/badge/Terraform-241827?style=for-the-badge&amp;logo=terraform&amp;logoColor=f59cc2" alt="Terraform">
+<img src="https://img.shields.io/badge/Ansible-241827?style=for-the-badge&amp;logo=ansible&amp;logoColor=f59cc2" alt="Ansible">
+<img src="https://img.shields.io/badge/GitHub%20Actions-241827?style=for-the-badge&amp;logo=githubactions&amp;logoColor=f59cc2" alt="GitHub Actions">
+<img src="https://img.shields.io/badge/Vercel-241827?style=for-the-badge&amp;logo=vercel&amp;logoColor=f59cc2" alt="Vercel">
+<img src="https://img.shields.io/badge/Linux-241827?style=for-the-badge&amp;logo=linux&amp;logoColor=f59cc2" alt="Linux">
+<img src="https://img.shields.io/badge/Figma-241827?style=for-the-badge&amp;logo=figma&amp;logoColor=f59cc2" alt="Figma">
+<img src="https://img.shields.io/badge/Canva-241827?style=for-the-badge" alt="Canva">
+<img src="https://img.shields.io/badge/Notion-241827?style=for-the-badge&amp;logo=notion&amp;logoColor=f59cc2" alt="Notion">
+<img src="https://img.shields.io/badge/Jira-241827?style=for-the-badge&amp;logo=jira&amp;logoColor=f59cc2" alt="Jira">
+<img src="https://img.shields.io/badge/Git-241827?style=for-the-badge&amp;logo=git&amp;logoColor=f59cc2" alt="Git">
+<img src="https://img.shields.io/badge/GitHub-241827?style=for-the-badge&amp;logo=github&amp;logoColor=f59cc2" alt="GitHub">
+<img src="https://img.shields.io/badge/VS%20Code-241827?style=for-the-badge&amp;logo=vscodium&amp;logoColor=f59cc2" alt="VS Code">
 </p>
 
 <br>
