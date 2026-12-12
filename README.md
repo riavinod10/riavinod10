@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/banner.svg" alt="Ria Vinod — fast models, faster-feeling interfaces" width="100%"></p>
 
-<p>Most AI is smart and hard to use. Most UI is easy to use and not very smart.<br><b>I'm building for the overlap.</b></p>
+<p align="center"><img src="assets/overlap.svg" alt="Most AI is smart and hard to use. Most UI is easy to use and not very smart. I'm building for the overlap." width="100%"></p>
 
 ### Tech Stack
 
