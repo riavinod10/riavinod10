@@ -16,7 +16,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,san
 </style>
 <rect x=".5" y=".5" width="899" height="339" rx="12" fill="#0d1117" stroke="#30363d"/>
 <text x="450.0" y="34" text-anchor="middle" class="t">Ria's Contribution Graph</text>
-<text x="450.0" y="52" text-anchor="middle" class="s">42 contributions · 15 Nov – 15 Dec</text>
+<text x="450.0" y="52" text-anchor="middle" class="s">44 contributions · 16 Nov – 16 Dec</text>
 <line x1="64" y1="282.0" x2="872" y2="282.0" stroke="#1f2630"/>
 <text x="54" y="286.0" text-anchor="end" class="ax">0</text>
 <line x1="64" y1="228.0" x2="872" y2="228.0" stroke="#1f2630"/>
@@ -28,70 +28,70 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,san
 <line x1="64" y1="66.0" x2="872" y2="66.0" stroke="#1f2630"/>
 <text x="54" y="70.0" text-anchor="end" class="ax">20</text>
 <line x1="64.0" y1="66" x2="64.0" y2="282" stroke="#1f2630" stroke-opacity=".55"/>
-<text x="64.0" y="300" text-anchor="middle" class="ax">15</text>
+<text x="64.0" y="300" text-anchor="middle" class="ax">16</text>
 <line x1="90.9" y1="66" x2="90.9" y2="282" stroke="#1f2630" stroke-opacity=".55"/>
-<text x="90.9" y="300" text-anchor="middle" class="ax">16</text>
+<text x="90.9" y="300" text-anchor="middle" class="ax">17</text>
 <line x1="117.9" y1="66" x2="117.9" y2="282" stroke="#1f2630" stroke-opacity=".55"/>
-<text x="117.9" y="300" text-anchor="middle" class="ax">17</text>
+<text x="117.9" y="300" text-anchor="middle" class="ax">18</text>
 <line x1="144.8" y1="66" x2="144.8" y2="282" stroke="#1f2630" stroke-opacity=".55"/>
-<text x="144.8" y="300" text-anchor="middle" class="ax">18</text>
+<text x="144.8" y="300" text-anchor="middle" class="ax">19</text>
 <line x1="171.7" y1="66" x2="171.7" y2="282" stroke="#1f2630" stroke-opacity=".55"/>
-<text x="171.7" y="300" text-anchor="middle" class="ax">19</text>
+<text x="171.7" y="300" text-anchor="middle" class="ax">20</text>
 <line x1="198.7" y1="66" x2="198.7" y2="282" stroke="#1f2630" stroke-opacity=".55"/>
-<text x="198.7" y="300" text-anchor="middle" class="ax">20</text>
+<text x="198.7" y="300" text-anchor="middle" class="ax">21</text>
 <line x1="225.6" y1="66" x2="225.6" y2="282" stroke="#1f2630" stroke-opacity=".55"/>
-<text x="225.6" y="300" text-anchor="middle" class="ax">21</text>
+<text x="225.6" y="300" text-anchor="middle" class="ax">22</text>
 <line x1="252.5" y1="66" x2="252.5" y2="282" stroke="#1f2630" stroke-opacity=".55"/>
-<text x="252.5" y="300" text-anchor="middle" class="ax">22</text>
+<text x="252.5" y="300" text-anchor="middle" class="ax">23</text>
 <line x1="279.5" y1="66" x2="279.5" y2="282" stroke="#1f2630" stroke-opacity=".55"/>
-<text x="279.5" y="300" text-anchor="middle" class="ax">23</text>
+<text x="279.5" y="300" text-anchor="middle" class="ax">24</text>
 <line x1="306.4" y1="66" x2="306.4" y2="282" stroke="#1f2630" stroke-opacity=".55"/>
-<text x="306.4" y="300" text-anchor="middle" class="ax">24</text>
+<text x="306.4" y="300" text-anchor="middle" class="ax">25</text>
 <line x1="333.3" y1="66" x2="333.3" y2="282" stroke="#1f2630" stroke-opacity=".55"/>
-<text x="333.3" y="300" text-anchor="middle" class="ax">25</text>
+<text x="333.3" y="300" text-anchor="middle" class="ax">26</text>
 <line x1="360.3" y1="66" x2="360.3" y2="282" stroke="#1f2630" stroke-opacity=".55"/>
-<text x="360.3" y="300" text-anchor="middle" class="ax">26</text>
+<text x="360.3" y="300" text-anchor="middle" class="ax">27</text>
 <line x1="387.2" y1="66" x2="387.2" y2="282" stroke="#1f2630" stroke-opacity=".55"/>
-<text x="387.2" y="300" text-anchor="middle" class="ax">27</text>
+<text x="387.2" y="300" text-anchor="middle" class="ax">28</text>
 <line x1="414.1" y1="66" x2="414.1" y2="282" stroke="#1f2630" stroke-opacity=".55"/>
-<text x="414.1" y="300" text-anchor="middle" class="ax">28</text>
+<text x="414.1" y="300" text-anchor="middle" class="ax">29</text>
 <line x1="441.1" y1="66" x2="441.1" y2="282" stroke="#1f2630" stroke-opacity=".55"/>
-<text x="441.1" y="300" text-anchor="middle" class="ax">29</text>
+<text x="441.1" y="300" text-anchor="middle" class="ax">30</text>
 <line x1="468.0" y1="66" x2="468.0" y2="282" stroke="#1f2630" stroke-opacity=".55"/>
-<text x="468.0" y="300" text-anchor="middle" class="ax">30</text>
+<text x="468.0" y="300" text-anchor="middle" class="ax">1</text>
 <line x1="494.9" y1="66" x2="494.9" y2="282" stroke="#1f2630" stroke-opacity=".55"/>
-<text x="494.9" y="300" text-anchor="middle" class="ax">1</text>
+<text x="494.9" y="300" text-anchor="middle" class="ax">2</text>
 <line x1="521.9" y1="66" x2="521.9" y2="282" stroke="#1f2630" stroke-opacity=".55"/>
-<text x="521.9" y="300" text-anchor="middle" class="ax">2</text>
+<text x="521.9" y="300" text-anchor="middle" class="ax">3</text>
 <line x1="548.8" y1="66" x2="548.8" y2="282" stroke="#1f2630" stroke-opacity=".55"/>
-<text x="548.8" y="300" text-anchor="middle" class="ax">3</text>
+<text x="548.8" y="300" text-anchor="middle" class="ax">4</text>
 <line x1="575.7" y1="66" x2="575.7" y2="282" stroke="#1f2630" stroke-opacity=".55"/>
-<text x="575.7" y="300" text-anchor="middle" class="ax">4</text>
+<text x="575.7" y="300" text-anchor="middle" class="ax">5</text>
 <line x1="602.7" y1="66" x2="602.7" y2="282" stroke="#1f2630" stroke-opacity=".55"/>
-<text x="602.7" y="300" text-anchor="middle" class="ax">5</text>
+<text x="602.7" y="300" text-anchor="middle" class="ax">6</text>
 <line x1="629.6" y1="66" x2="629.6" y2="282" stroke="#1f2630" stroke-opacity=".55"/>
-<text x="629.6" y="300" text-anchor="middle" class="ax">6</text>
+<text x="629.6" y="300" text-anchor="middle" class="ax">7</text>
 <line x1="656.5" y1="66" x2="656.5" y2="282" stroke="#1f2630" stroke-opacity=".55"/>
-<text x="656.5" y="300" text-anchor="middle" class="ax">7</text>
+<text x="656.5" y="300" text-anchor="middle" class="ax">8</text>
 <line x1="683.5" y1="66" x2="683.5" y2="282" stroke="#1f2630" stroke-opacity=".55"/>
-<text x="683.5" y="300" text-anchor="middle" class="ax">8</text>
+<text x="683.5" y="300" text-anchor="middle" class="ax">9</text>
 <line x1="710.4" y1="66" x2="710.4" y2="282" stroke="#1f2630" stroke-opacity=".55"/>
-<text x="710.4" y="300" text-anchor="middle" class="ax">9</text>
+<text x="710.4" y="300" text-anchor="middle" class="ax">10</text>
 <line x1="737.3" y1="66" x2="737.3" y2="282" stroke="#1f2630" stroke-opacity=".55"/>
-<text x="737.3" y="300" text-anchor="middle" class="ax">10</text>
+<text x="737.3" y="300" text-anchor="middle" class="ax">11</text>
 <line x1="764.3" y1="66" x2="764.3" y2="282" stroke="#1f2630" stroke-opacity=".55"/>
-<text x="764.3" y="300" text-anchor="middle" class="ax">11</text>
+<text x="764.3" y="300" text-anchor="middle" class="ax">12</text>
 <line x1="791.2" y1="66" x2="791.2" y2="282" stroke="#1f2630" stroke-opacity=".55"/>
-<text x="791.2" y="300" text-anchor="middle" class="ax">12</text>
+<text x="791.2" y="300" text-anchor="middle" class="ax">13</text>
 <line x1="818.1" y1="66" x2="818.1" y2="282" stroke="#1f2630" stroke-opacity=".55"/>
-<text x="818.1" y="300" text-anchor="middle" class="ax">13</text>
+<text x="818.1" y="300" text-anchor="middle" class="ax">14</text>
 <line x1="845.1" y1="66" x2="845.1" y2="282" stroke="#1f2630" stroke-opacity=".55"/>
-<text x="845.1" y="300" text-anchor="middle" class="ax">14</text>
+<text x="845.1" y="300" text-anchor="middle" class="ax">15</text>
 <line x1="872.0" y1="66" x2="872.0" y2="282" stroke="#1f2630" stroke-opacity=".55"/>
-<text x="872.0" y="300" text-anchor="middle" class="ax">15</text>
+<text x="872.0" y="300" text-anchor="middle" class="ax">16</text>
 <text x="468.0" y="328" text-anchor="middle" class="lb">DAYS</text>
 <text transform="translate(20 174.0) rotate(-90)" text-anchor="middle" class="lb">CONTRIBUTIONS</text>
-<g clip-path="url(#c)"><path d="M64.0,282.0 C68.5,282.0 82.0,282.0 90.9,282.0 C99.9,282.0 108.9,282.0 117.9,282.0 C126.8,282.0 135.8,282.0 144.8,282.0 C153.8,282.0 162.8,282.0 171.7,282.0 C180.7,282.0 189.7,282.0 198.7,282.0 C207.6,282.0 216.6,282.0 225.6,282.0 C234.6,282.0 243.6,282.0 252.5,282.0 C261.5,282.0 270.5,282.0 279.5,282.0 C288.4,282.0 297.4,282.0 306.4,282.0 C315.4,282.0 324.4,282.0 333.3,282.0 C342.3,282.0 351.3,282.0 360.3,282.0 C369.2,282.0 378.2,282.0 387.2,282.0 C396.2,282.0 405.2,282.0 414.1,282.0 C423.1,282.0 432.1,282.0 441.1,282.0 C450.0,274.8 459.0,238.8 468.0,238.8 C477.0,238.8 486.0,276.6 494.9,282.0 C503.9,282.0 512.9,271.2 521.9,271.2 C530.8,271.2 539.8,280.2 548.8,282.0 C557.8,282.0 566.8,282.0 575.7,282.0 C584.7,282.0 593.7,282.0 602.7,282.0 C611.6,282.0 620.6,282.0 629.6,282.0 C638.6,265.8 647.6,190.2 656.5,184.8 C665.5,179.4 674.5,247.8 683.5,249.6 C692.4,251.4 701.4,201.0 710.4,195.6 C719.4,190.2 728.4,202.8 737.3,217.2 C746.3,231.6 755.3,282.0 764.3,282.0 C773.2,282.0 782.2,217.2 791.2,217.2 C800.2,217.2 809.2,276.6 818.1,282.0 C827.1,282.0 836.1,253.2 845.1,249.6 C854.0,246.0 867.5,258.6 872.0,260.4 L872.0,282 L64.0,282 Z" fill="url(#a)"/><path d="M64.0,282.0 C68.5,282.0 82.0,282.0 90.9,282.0 C99.9,282.0 108.9,282.0 117.9,282.0 C126.8,282.0 135.8,282.0 144.8,282.0 C153.8,282.0 162.8,282.0 171.7,282.0 C180.7,282.0 189.7,282.0 198.7,282.0 C207.6,282.0 216.6,282.0 225.6,282.0 C234.6,282.0 243.6,282.0 252.5,282.0 C261.5,282.0 270.5,282.0 279.5,282.0 C288.4,282.0 297.4,282.0 306.4,282.0 C315.4,282.0 324.4,282.0 333.3,282.0 C342.3,282.0 351.3,282.0 360.3,282.0 C369.2,282.0 378.2,282.0 387.2,282.0 C396.2,282.0 405.2,282.0 414.1,282.0 C423.1,282.0 432.1,282.0 441.1,282.0 C450.0,274.8 459.0,238.8 468.0,238.8 C477.0,238.8 486.0,276.6 494.9,282.0 C503.9,282.0 512.9,271.2 521.9,271.2 C530.8,271.2 539.8,280.2 548.8,282.0 C557.8,282.0 566.8,282.0 575.7,282.0 C584.7,282.0 593.7,282.0 602.7,282.0 C611.6,282.0 620.6,282.0 629.6,282.0 C638.6,265.8 647.6,190.2 656.5,184.8 C665.5,179.4 674.5,247.8 683.5,249.6 C692.4,251.4 701.4,201.0 710.4,195.6 C719.4,190.2 728.4,202.8 737.3,217.2 C746.3,231.6 755.3,282.0 764.3,282.0 C773.2,282.0 782.2,217.2 791.2,217.2 C800.2,217.2 809.2,276.6 818.1,282.0 C827.1,282.0 836.1,253.2 845.1,249.6 C854.0,246.0 867.5,258.6 872.0,260.4" fill="none" stroke="url(#l)" stroke-width="3" stroke-linecap="round" filter="url(#g)"/></g>
+<g clip-path="url(#c)"><path d="M64.0,282.0 C68.5,282.0 82.0,282.0 90.9,282.0 C99.9,282.0 108.9,282.0 117.9,282.0 C126.8,282.0 135.8,282.0 144.8,282.0 C153.8,282.0 162.8,282.0 171.7,282.0 C180.7,282.0 189.7,282.0 198.7,282.0 C207.6,282.0 216.6,282.0 225.6,282.0 C234.6,282.0 243.6,282.0 252.5,282.0 C261.5,282.0 270.5,282.0 279.5,282.0 C288.4,282.0 297.4,282.0 306.4,282.0 C315.4,282.0 324.4,282.0 333.3,282.0 C342.3,282.0 351.3,282.0 360.3,282.0 C369.2,282.0 378.2,282.0 387.2,282.0 C396.2,282.0 405.2,282.0 414.1,282.0 C423.1,274.8 432.1,238.8 441.1,238.8 C450.0,238.8 459.0,276.6 468.0,282.0 C477.0,282.0 486.0,271.2 494.9,271.2 C503.9,271.2 512.9,280.2 521.9,282.0 C530.8,282.0 539.8,282.0 548.8,282.0 C557.8,282.0 566.8,282.0 575.7,282.0 C584.7,282.0 593.7,282.0 602.7,282.0 C611.6,265.8 620.6,190.2 629.6,184.8 C638.6,179.4 647.6,247.8 656.5,249.6 C665.5,251.4 674.5,201.0 683.5,195.6 C692.4,190.2 701.4,202.8 710.4,217.2 C719.4,231.6 728.4,282.0 737.3,282.0 C746.3,282.0 755.3,217.2 764.3,217.2 C773.2,217.2 782.2,276.6 791.2,282.0 C800.2,282.0 809.2,253.2 818.1,249.6 C827.1,246.0 836.1,258.6 845.1,260.4 C854.0,262.2 867.5,260.4 872.0,260.4 L872.0,282 L64.0,282 Z" fill="url(#a)"/><path d="M64.0,282.0 C68.5,282.0 82.0,282.0 90.9,282.0 C99.9,282.0 108.9,282.0 117.9,282.0 C126.8,282.0 135.8,282.0 144.8,282.0 C153.8,282.0 162.8,282.0 171.7,282.0 C180.7,282.0 189.7,282.0 198.7,282.0 C207.6,282.0 216.6,282.0 225.6,282.0 C234.6,282.0 243.6,282.0 252.5,282.0 C261.5,282.0 270.5,282.0 279.5,282.0 C288.4,282.0 297.4,282.0 306.4,282.0 C315.4,282.0 324.4,282.0 333.3,282.0 C342.3,282.0 351.3,282.0 360.3,282.0 C369.2,282.0 378.2,282.0 387.2,282.0 C396.2,282.0 405.2,282.0 414.1,282.0 C423.1,274.8 432.1,238.8 441.1,238.8 C450.0,238.8 459.0,276.6 468.0,282.0 C477.0,282.0 486.0,271.2 494.9,271.2 C503.9,271.2 512.9,280.2 521.9,282.0 C530.8,282.0 539.8,282.0 548.8,282.0 C557.8,282.0 566.8,282.0 575.7,282.0 C584.7,282.0 593.7,282.0 602.7,282.0 C611.6,265.8 620.6,190.2 629.6,184.8 C638.6,179.4 647.6,247.8 656.5,249.6 C665.5,251.4 674.5,201.0 683.5,195.6 C692.4,190.2 701.4,202.8 710.4,217.2 C719.4,231.6 728.4,282.0 737.3,282.0 C746.3,282.0 755.3,217.2 764.3,217.2 C773.2,217.2 782.2,276.6 791.2,282.0 C800.2,282.0 809.2,253.2 818.1,249.6 C827.1,246.0 836.1,258.6 845.1,260.4 C854.0,262.2 867.5,260.4 872.0,260.4" fill="none" stroke="url(#l)" stroke-width="3" stroke-linecap="round" filter="url(#g)"/></g>
 <circle class="p" style="animation-delay:0.20s" cx="64.0" cy="282.0" r="4" fill="#0d1117" stroke="#a78bfa" stroke-width="2"/>
 <circle class="p" style="animation-delay:0.27s" cx="90.9" cy="282.0" r="4" fill="#0d1117" stroke="#a78bfa" stroke-width="2"/>
 <circle class="p" style="animation-delay:0.35s" cx="117.9" cy="282.0" r="4" fill="#0d1117" stroke="#a78bfa" stroke-width="2"/>
@@ -106,21 +106,21 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,san
 <circle class="p" style="animation-delay:1.01s" cx="360.3" cy="282.0" r="4" fill="#0d1117" stroke="#a78bfa" stroke-width="2"/>
 <circle class="p" style="animation-delay:1.08s" cx="387.2" cy="282.0" r="4" fill="#0d1117" stroke="#a78bfa" stroke-width="2"/>
 <circle class="p" style="animation-delay:1.15s" cx="414.1" cy="282.0" r="4" fill="#0d1117" stroke="#a78bfa" stroke-width="2"/>
-<circle class="p" style="animation-delay:1.23s" cx="441.1" cy="282.0" r="4" fill="#0d1117" stroke="#a78bfa" stroke-width="2"/>
-<circle class="p" style="animation-delay:1.30s" cx="468.0" cy="238.8" r="4" fill="#0d1117" stroke="#f59cc2" stroke-width="2"/>
-<circle class="p" style="animation-delay:1.37s" cx="494.9" cy="282.0" r="4" fill="#0d1117" stroke="#a78bfa" stroke-width="2"/>
-<circle class="p" style="animation-delay:1.45s" cx="521.9" cy="271.2" r="4" fill="#0d1117" stroke="#f59cc2" stroke-width="2"/>
+<circle class="p" style="animation-delay:1.23s" cx="441.1" cy="238.8" r="4" fill="#0d1117" stroke="#f59cc2" stroke-width="2"/>
+<circle class="p" style="animation-delay:1.30s" cx="468.0" cy="282.0" r="4" fill="#0d1117" stroke="#a78bfa" stroke-width="2"/>
+<circle class="p" style="animation-delay:1.37s" cx="494.9" cy="271.2" r="4" fill="#0d1117" stroke="#f59cc2" stroke-width="2"/>
+<circle class="p" style="animation-delay:1.45s" cx="521.9" cy="282.0" r="4" fill="#0d1117" stroke="#a78bfa" stroke-width="2"/>
 <circle class="p" style="animation-delay:1.52s" cx="548.8" cy="282.0" r="4" fill="#0d1117" stroke="#a78bfa" stroke-width="2"/>
 <circle class="p" style="animation-delay:1.59s" cx="575.7" cy="282.0" r="4" fill="#0d1117" stroke="#a78bfa" stroke-width="2"/>
 <circle class="p" style="animation-delay:1.67s" cx="602.7" cy="282.0" r="4" fill="#0d1117" stroke="#a78bfa" stroke-width="2"/>
-<circle class="p" style="animation-delay:1.74s" cx="629.6" cy="282.0" r="4" fill="#0d1117" stroke="#a78bfa" stroke-width="2"/>
-<circle class="p" style="animation-delay:1.81s" cx="656.5" cy="184.8" r="4" fill="#0d1117" stroke="#f59cc2" stroke-width="2"/>
-<circle class="p" style="animation-delay:1.89s" cx="683.5" cy="249.6" r="4" fill="#0d1117" stroke="#f59cc2" stroke-width="2"/>
-<circle class="p" style="animation-delay:1.96s" cx="710.4" cy="195.6" r="4" fill="#0d1117" stroke="#f59cc2" stroke-width="2"/>
-<circle class="p" style="animation-delay:2.03s" cx="737.3" cy="217.2" r="4" fill="#0d1117" stroke="#f59cc2" stroke-width="2"/>
-<circle class="p" style="animation-delay:2.11s" cx="764.3" cy="282.0" r="4" fill="#0d1117" stroke="#a78bfa" stroke-width="2"/>
-<circle class="p" style="animation-delay:2.18s" cx="791.2" cy="217.2" r="4" fill="#0d1117" stroke="#f59cc2" stroke-width="2"/>
-<circle class="p" style="animation-delay:2.25s" cx="818.1" cy="282.0" r="4" fill="#0d1117" stroke="#a78bfa" stroke-width="2"/>
-<circle class="p" style="animation-delay:2.33s" cx="845.1" cy="249.6" r="4" fill="#0d1117" stroke="#f59cc2" stroke-width="2"/>
+<circle class="p" style="animation-delay:1.74s" cx="629.6" cy="184.8" r="4" fill="#0d1117" stroke="#f59cc2" stroke-width="2"/>
+<circle class="p" style="animation-delay:1.81s" cx="656.5" cy="249.6" r="4" fill="#0d1117" stroke="#f59cc2" stroke-width="2"/>
+<circle class="p" style="animation-delay:1.89s" cx="683.5" cy="195.6" r="4" fill="#0d1117" stroke="#f59cc2" stroke-width="2"/>
+<circle class="p" style="animation-delay:1.96s" cx="710.4" cy="217.2" r="4" fill="#0d1117" stroke="#f59cc2" stroke-width="2"/>
+<circle class="p" style="animation-delay:2.03s" cx="737.3" cy="282.0" r="4" fill="#0d1117" stroke="#a78bfa" stroke-width="2"/>
+<circle class="p" style="animation-delay:2.11s" cx="764.3" cy="217.2" r="4" fill="#0d1117" stroke="#f59cc2" stroke-width="2"/>
+<circle class="p" style="animation-delay:2.18s" cx="791.2" cy="282.0" r="4" fill="#0d1117" stroke="#a78bfa" stroke-width="2"/>
+<circle class="p" style="animation-delay:2.25s" cx="818.1" cy="249.6" r="4" fill="#0d1117" stroke="#f59cc2" stroke-width="2"/>
+<circle class="p" style="animation-delay:2.33s" cx="845.1" cy="260.4" r="4" fill="#0d1117" stroke="#f59cc2" stroke-width="2"/>
 <circle class="p" style="animation-delay:2.40s" cx="872.0" cy="260.4" r="4" fill="#0d1117" stroke="#f59cc2" stroke-width="2"/>
 </svg>
